@@ -5,7 +5,7 @@ in Sketch 101 or earlier.
 
 ## Install
 
-- [**Download the plugin**](https://github.com/jorgesketch/backfill/releases/latest/download/backfill.sketchplugin.zip),
+- [**Download the plugin**](https://github.com/dfmedrano/backfill/releases/latest/download/backfill.sketchplugin.zip),
   then double-click `Backfill.sketchplugin` to install it.
 
 Requires **Sketch 2026.1 or newer**.
